@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web page</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body>
+
+
+
+     <header class="bg-[#333333] px-[30px] flex justify-between py-[12px] md:px-[80px]">
+      <p class="text-[#666666] text-[12px]">
+        Store Location: Lincoln- 344, Illinois, Chicago, USA
+      </p>
+      <div class="flex gap-[20px]">
+        <a class="text-[#666666] text-[12px]" href="#">Eng</a>
+        <a class="text-[#666666] text-[12px]" href="#">USD</a>
+        <a class="text-[#666666] text-[12px]" href="#">Sign In / Sign Up</a>
+      </div>
+    </header>
+    <hr />
+
+    <div
+      class="px-[30px] flex justify-between py-[30px] items-center md:px-[80px]"
+    >
+      <div><img src="./imgs/logo.svg" alt="" /></div>
+
+      <div class="flex w-[500px] bg-gray-100 rounded-lg overflow-hidden border">
+        <div class="flex items-center px-3 text-gray-500">🔍</div>
+        <input
+          type="text"
+          placeholder="Search"
+          class="flex-1 px-2 py-3 bg-transparent outline-none"
+        />
+        <button
+          class="bg-green-500 hover:bg-green-600 text-white px-6 font-semibold"
+        >
+          Search
+        </button>
+      </div>
+
+      <div class="flex gap-3 items-center">
+        <a href="#"></a> <img src="./imgs/like.svg" alt="" /><img
+          src=""
+          alt=""
+        />
+        <a href="#"><img src="./imgs/card.svg" alt="" /></a>
+      </div>
+    </div> <hr>
+
+    <nav
+      class="hidden px-[30px] py-[20px] md:block md:flex md:justify-between items-center md:px-[80px]"
+    id="show">
+      <div class="flex gap-[30px] items-center">
+        <a class="text-[#999999] text-[14px] hover:text-[#FFFFFF]" href="#"
+          >Home</a
+        >
+        <a class="text-[#999999] text-[14px] hover:text-[#FFFFFF]" href="#"
+          >Shop</a
+        >
+        <a class="text-[#999999] text-[14px] hover:text-[#FFFFFF]" href="#"
+          >Pages</a
+        >
+        <a class="text-[#999999] text-[14px] hover:text-[#FFFFFF]" href="#"
+          >Blog</a
+        >
+        <a class="text-[#999999] text-[14px] hover:text-[#FFFFFF]" href="#"
+          >About Us</a
+        >
+        <a class="text-[#999999] text-[14px] hover:text-[#FFFFFF]" href="#"
+          >Contact Us</a
+        >
+      </div>
+      <h3 class="text-[#1A1A1A] text-[14px]">(219) 555-0114</h3>
+    </nav>
+
+    <div id="overlay" class="fixed inset-0 bg-black/90 hidden">
+
+    </div>
+
+    <!-- draywer -->
+
+    <div id="drawer" class="fixed top-0 left-[-300px] w-[300px] h-full bg-white shadow-lg transition-all duration-300 p-5">
+
+<h2 class="text-xl font-bold mb-4 text-center">Menu</h2>
+<div class="flex flex-col gap-[30px] items-center ">
+        <a class="text-[#999999] text-[14px] hover:text-[green]" href="#"
+          >Home</a
+        >
+        <a class="text-[#999999] text-[14px] hover:text-[green]" href="#"
+          >Shop</a
+        >
+        <a class="text-[#999999] text-[14px] hover:text-[green]" href="#"
+          >Pages</a
+        >
+        <a class="text-[#999999] text-[14px] hover:text-[green]" href="#"
+          >Blog</a
+        >
+        <a class="text-[#999999] text-[14px] hover:text-[green]" href="#"
+          >About Us</a
+        >
+        <a class="text-[#999999] text-[14px] hover:text-[green]" href="#"
+          >Contact Us</a
+        >
+      </div>
+
+</div>
+
+
+    <div class="px-[30px] py-[20px] flex justify-end  md:hidden">
+      <button class="text-[green]" id="openshow">show</button>
+    </div>
+
+
+    <section  class="bg-[url('imgs/mevalar.jpg')] bg-cover bg-center px-[30px] md:px-[80px]  py-[48px]">
+        <div class="flex flex-row gap-6">
+            <a class="hover:bg-[red] rounded-lg" href="#"><img src="./imgs/Home.svg" alt=""></a>
+            <a class="text-[#999999] text-4 hover:text-[yellow]" href="#">Category</a>
+            <a class="text-[#999999] text-4 hover:text-[yellow] "  href="#">Vegetables</a>
+            <a class="text-[#999999] text-4 hover:text-[yellow] " href="#">Chinese Cabbage</a>
+        </div>
+    </section>
+
+
+
+    <section class="px-[30px] py-[40px] md:px-[80px] grid grid-cols-1 md:grid-cols-2">
+
+        <div class="flex flex-row gap-3 items-center">
+             <div class="flex flex-col items-center ">
+                   <div><img src="./imgs/jj.png" class="thumb w-20 cursor-pointer border-2 border-green-500 rounded-lg" alt=""></div>
+                   <div><img src="./imgs/bar.png" class="thumb w-20 cursor-pointer rounded-lg" alt=""></div>
+                   <div><img src="./imgs/ll.png" class="thumb w-20 cursor-pointer rounded-lg" alt=""></div>
+                   <div><img src="./imgs/juft.png" class="thumb w-20 cursor-pointer rounded-lg" alt=""></div>
+             </div>
+             <div>
+                 <div ><img id="mainImage" src="./imgs/jj.png" class="w-[400px] object-cover shadow-lg transition duration-300" alt=""></div>
+             </div>
+        </div>
+
+
+
+        
+<div class="flex flex-col gap-3" >
+  <div class="flex items-center gap-2">
+    <h4 class="text-[#1A1A1A] text-[36px]">Chinese Cabbage</h4>
+    <button class="text-[#2C742F] flex items-center text-[14px] p-2 bg-[#20B52633]">In Stock</button>
+  </div>
+  <div class="flex items-center gap-3">
+    <img src="./imgs/rat.svg" alt="">
+    <h5 class="text-[#333333] text-[14px]">SKU: <span class="text-[#666666] text-[14px]">2,51,594</span></h5>
+  </div>
+
+  <div class="flex items-center gap-2">
+    <p class="textx-[#B3B3B3] text-[20px]">$48.00 <span class="text-[#2C742F] text-[24px]">$17.28</span></p>
+    <button class="text-[#EA4B48] text-[14px] bg-[#EA4B481A] border px-[10px] py-[3px]">64% Off</button>
+
+  </div>
+  <hr>
+  <div class="flex justify-between items-center">
+
+    <div class="flex items-center gap-2">
+      <h4 class="text-[#1A1A1A] text-[14px]">Brand:</h4>
+      <img src="./imgs/barg.svg" alt="">
+    </div>
+
+    <div class="flex items-center gap-3">
+      <p class="text-[#1A1A1A] text-[14px]">Share item:</p>
+      <img src="./imgs/Share.svg" alt="">
+    </div>
+  </div>
+
+  <p class="text-[#808080] text-[14px]">Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Nulla nibh diam, blandit vel consequat nec, ultrices et ipsum. Nulla varius magna a consequat pulvinar. </p>
+<hr>
+<div class="flex justify-between items-center ">
+<div class="flex gap-1 items-center">
+<button><img src="./imgs/Minus.svg" alt=""></button>
+<p>5</p>
+<button><img src="./imgs/Plus.svg" alt=""></button>
+</div>
+
+<div>
+
+  <button class="text-[#FFFFFF] text-[16px] bg-[#00B207] border rounded-lg  px-[30px] py-[16px] md:px-[160px]">Add to Cart</button>
+</div>
+<div><img src="./imgs/yurakk.svg" alt=""></div>
+</div>
+
+<p class="text-[#1A1A1A] text-[14px]">Category: <span class="text-[#808080] text-[14px]">Vegetables</span></p>
+
+<h4 class="text-[#1A1A1A] text-[14px]">Tag: <span class="text-[#808080] text-[14px]">Vegetables Healthy <span class="text-[#1A1A1A] text-[14px]">Chinese</span> Cabbage Green Cabbage</h4>
+</div>
+
+            
+      
+    </section>
+
+  <div class="flex justify-center gap-4 items-center ">
+        <a class="text-[#808080] text-[16px] hover:text-[#1A1A1A] hover:text-underline" href="#">Descriptions</a>
+        <a class="text-[#808080] text-[16px] hover:text-[#1A1A1A] hover:text-underline" href="#">Additional Information</a>
+        <a class="text-[#808080] text-[16px] hover:text-[#1A1A1A] hover:text-underline" href="#">Customer Feedback</a>
+      </div>
+      <hr>
+    <section class="grid grid-cols-1   px-[30px] py-[30px] md:px-[80px] md:grid-cols-2 md:gap-[30px]">
+    
+    <div class="text-[#808080] text-[14px]">
+      <p>Sed commodo aliquam dui ac porta. Fusce ipsum felis, imperdiet at posuere ac, viverra at mauris. Maecenas tincidunt ligula a sem vestibulum pharetra. Maecenas auctor tortor lacus, nec laoreet nisi porttitor vel. Etiam tincidunt metus vel dui interdum sollicitudin. Mauris sem ante, vestibulum nec orci vitae, aliquam mollis lacus. Sed et condimentum arcu, id molestie tellus. Nulla facilisi. Nam scelerisque vitae justo a convallis. Morbi urna ipsum, placerat quis commodo quis, egestas elementum leo. Donec convallis mollis enim. Aliquam id mi quam. Phasellus nec fringilla elit. <br> <br>
+
+Nulla mauris tellus, feugiat quis pharetra sed, gravida ac dui. Sed iaculis, metus faucibus elementum tincidunt, turpis mi viverra velit, pellentesque tristique neque mi eget nulla. Proin luctus elementum neque et pharetra. </p>
+
+<div class="flex gap-[10px] pt-[30px] pb-[10px]">
+  <img class="bg-[green] rounded-[50%] p-1" src="./imgs/Pitichka.svg" alt="">
+  <h4 class="text-[#808080] text-[14px]">100 g of fresh leaves provides.</h4>
+</div>
+
+<div class="flex gap-[10px] pb-[10px]">
+  <img  class="bg-[green] rounded-[50%] p-1" src="imgs/Pitichka.svg" alt="">
+  <h4 class="text-[#808080] text-[14px]">Aliquam ac est at augue volutpat elementum.</h4>
+</div>
+
+<div class="flex gap-[10px] pb-[10px]">
+  <img  class="bg-[green] rounded-[50%] p-1" src="imgs/Pitichka.svg" alt="">
+  <h4 class="text-[#808080] text-[14px]">Quisque nec enim eget sapien molestie.</h4>
+</div>
+
+<div class="flex gap-[10px] pb-[10px]">
+  <img  class="bg-[green] rounded-[50%] p-1" src="imgs/Pitichka.svg" alt="">
+  <h4 class="text-[#808080] text-[14px]">Proin convallis odio volutpat finibus posuere.</h4>
+</div>
+
+<p class="text-[#808080] text-[14px]">Cras et diam maximus, accumsan sapien et, sollicitudin velit. Nulla blandit eros non turpis lobortis iaculis at ut massa. </p>
+    </div>
+
+
+    <div class="flex flex-col gap-4">
+
+      <img src="./imgs/soqol.png" alt="">
+      <div class="flex justify-between border px-4 py-4 rounded-lg">
+        <div class="flex gap-1">
+          <img src="./imgs/foiz.svg" alt="">
+          <div class="flex flex-col gap-1">
+            <h5 class="text-[#1A1A1A] text-[14px]">64% Discount</h5>
+            <p class="text-[#808080] text-[13px]">Save your 64% money with us</p>
+          </div>
+        </div>
+
+
+         <div  class="flex gap-1">
+          <img src="./imgs/bargg.svg" alt="">
+          <div class="flex flex-col gap-1">
+            <h5 class="text-[#1A1A1A] text-[14px]">100% Organic</h5>
+            <p class="text-[#808080] text-[13px]">100% Organic Vegetables</p>
+          </div>
+        </div>
+
+
+      </div>
+    </div>
+
+    </section>
+
+
+    <section class="px-[30px] py-[30px] md:px-[80px]">
+
+      <div class="flex justify-center"><h3 class="text-[#1A1A1A] text-[32px]">Related Products</h3></div>
+     <div class="grid grid-cols-1 gap-4 items-center md:grid-cols-4 md:items-center">
+
+      <div class="p-2 border rounded-lg ">
+
+        <div class="relative">
+       <div>   <img  src="./imgs/olmaaa.jpg" alt=""></div>
+          <img class="absolute  top-2 left-2" src="./imgs/Sale.svg" alt="">
+
+          
+        </div>
+        <h5 class="text-[#4D4D4D] text-[14px]">Green Apple</h5>
+        <div class="flex justify-between items-center"><p class="text-[#1A1A1A] text-[16px]">$14.99 <span>$20.99</span></p>
+        <img src="./imgs/kod.svg" alt="">
+        </div>
+        <img src="./imgs/yuuu.svg" alt="">
+      </div>
+
+
+      <div class="p-2 border rounded-lg ">
+
+        <div class="relative">
+        <div>  <img  src="./imgs/gulkaram.jpg" alt=""></div>
+          <img class="absolute  top-2 left-2" src="./imgs/Sale.svg" alt="">
+
+          
+        </div>
+        <h5 class="text-[#4D4D4D] text-[14px]">Chanise Cabbage</h5>
+        <div class="flex justify-between items-center"><p class="text-[#1A1A1A] text-[16px]">$14.99 <span>$20.99</span></p>
+        <img src="./imgs/kod.svg" alt="">
+        </div>
+        <img src="./imgs/yuuu.svg" alt="">
+      </div>
+
+
+
+      <div class="p-2 border rounded-lg ">
+
+        <div class="relative">
+<div>          <img  src="./imgs/bolgarski.jpg" alt=""></div>
+          <img class="absolute  top-2 left-2" src="./imgs/Sale.svg" alt="">
+
+          
+        </div>
+        <h5 class="text-[#4D4D4D] text-[14px]">Green Capsicum</h5>
+        <div class="flex justify-between items-center"><p class="text-[#1A1A1A] text-[16px]">$14.99 <span>$20.99</span></p>
+        <img src="./imgs/kod.svg" alt="">
+        </div>
+        <img src="./imgs/yuuu.svg" alt="">
+      </div>
+
+
+      <div class="p-2 border rounded-lg">
+
+        <div class="relative">
+         <div> <img  src="./imgs/ll.jpg" alt=""></div>
+          <img class="absolute  top-2 left-2" src="./imgs/Sale.svg" alt="">
+
+          
+        </div>
+        <h5 class="text-[#4D4D4D] text-[14px]">Ladies Finger</h5>
+        <div class="flex justify-between items-center"><p class="text-[#1A1A1A] text-[16px]">$14.99 <span>$20.99</span></p>
+        <img src="./imgs/kod.svg" alt="">
+        </div>
+        <img src="./imgs/yuuu.svg" alt="">
+      </div>
+     </div>
+
+    </section>
+
+    <section class="px-[30px] py-[30px] flex flex-col gap-4 md:flex-row md:justify-between md:px-[80px]">
+
+      <div class="flex flex-col gap-2">
+        <h3 class="text-[#1A1A1A] text-[24px]">Subcribe our Newsletter</h3>
+        <p class="text-[#999999] text-[14px]">Pellentesque eu nibh eget mauris congue mattis mattis nec tellus. Phasellus imperdiet elit eu magna.</p>
+      </div>
+      <div class="flex gap-2 items-center">
+       <div class=" items-center bg-gray-100 rounded-lg p-2">
+    
+    <input 
+      type="email" 
+      placeholder="Your email address"
+      class="flex-1 bg-transparent px-5 py-3 outline-none text-gray-600 placeholder-gray-400 rounded-full"
+    />
+
+    <button 
+      class="bg-green-600 hover:bg-green-700 text-white px-8 py-3 rounded-full font-semibold transition">
+      Subscribe
+    </button>
+
+  </div>
+  <img src="./imgs/f.svg" alt="">
+</div>
+    </section>
+
+
+
+    <footer class="px-[30px] py-[30px] grid grid-cols-2 bg-[#1A1A1A] md:grid-cols-5 md:px-[80px]">
+
+      <div class="flex flex-col items-center gap-2">
+        <img src="./imgs/eco.svg" alt="">
+        <p class="text-[#808080] text-[14px]">Morbi cursus porttitor enim lobortis molestie. Duis gravida turpis dui, eget bibendum magna congue nec.</p>
+        <h4 class="text-[#FFFFFF] text-[14px]">(219) 555-0114
+<span class="text-[#808080] text-[16px]">or</span>
+Proxy@gmail.com</h4>
+      </div>
+      <div class="flex flex-col items-center justify-start gap-2">
+        <h4 class="text-[#FFFFFF] text-[16px]">My Account</h4>
+        <a class="text-[#999999] text-[14px] hover:text-[#FFFFFF]" href="#">My Account</a>
+        <a class="text-[#999999] text-[14px] hover:text-[#FFFFFF]" href="#">Order History</a>
+        <a class="text-[#999999] text-[14px] hover:text-[#FFFFFF]" href="#">Shoping Cart</a>
+        <a class="text-[#999999] text-[14px] hover:text-[#FFFFFF]" href="#">Wishlist</a>
+      </div>
+
+          <div class="flex flex-col items-center gap-2">
+        <h4  class="text-[#FFFFFF] text-[16px]">Helps</h4>
+        <a class="text-[#999999] text-[14px] hover:text-[#FFFFFF]" href="#">Contact</a>
+        <a class="text-[#999999] text-[14px] hover:text-[#FFFFFF]" href="#">Faqs</a>
+        <a class="text-[#999999] text-[14px] hover:text-[#FFFFFF]" href="#">Terms & Condition</a>
+        <a class="text-[#999999] text-[14px] hover:text-[#FFFFFF]" href="#">Privacy Policy</a>
+      </div>
+
+          <div class="flex flex-col items-center gap-2">
+        <h4  class="text-[#FFFFFF] text-[16px]">Proxy</h4>
+        <a class="text-[#999999] text-[14px] hover:text-[#FFFFFF]" href="#">About</a>
+        <a class="text-[#999999] text-[14px] hover:text-[#FFFFFF]" href="#">Shop</a>
+        <a class="text-[#999999] text-[14px] hover:text-[#FFFFFF]" href="#">Product</a>
+        <a class="text-[#999999] text-[14px] hover:text-[#FFFFFF]" href="#">Track Order</a>
+      </div>
+
+          <div class="flex flex-col items-center gap-2">
+        <h4  class="text-[#FFFFFF] text-[16px]">Categories</h4>
+        <a class="text-[#999999] text-[14px] hover:text-[#FFFFFF]" href="#">Fruit & Vegetables</a>
+        <a class="text-[#999999] text-[14px] hover:text-[#FFFFFF]" href="#">Meat & Fish</a>
+        <a class="text-[#999999] text-[14px] hover:text-[#FFFFFF]" href="#">Bread & Bakery</a>
+        <a class="text-[#999999] text-[14px] hover:text-[#FFFFFF]" href="#">Beauty & Health</a>
+      </div>
+    </footer>
+    
+
+    <script src="./script.js">
+
+
+    </script>
+
+    <script src="./script2.js">
+
+    </script>
+</body>
+</html>
